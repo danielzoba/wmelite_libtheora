@@ -33,6 +33,7 @@ LOCAL_SRC_FILES += \
         $(LOCAL_PATH)/lib/decinfo.c \
         $(LOCAL_PATH)/lib/decode.c \
         $(LOCAL_PATH)/lib/dequant.c \
+        $(LOCAL_PATH)/lib/encoder_disabled.c \
         $(LOCAL_PATH)/lib/fragment.c \
         $(LOCAL_PATH)/lib/huffdec.c \
         $(LOCAL_PATH)/lib/idct.c \
@@ -70,6 +71,7 @@ LOCAL_SRC_FILES += \
 LOCAL_CFLAGS += -D_X86 -DOC_X86_ASM
 
 endif
+
 ifeq ($(TARGET_ARCH_ABI),x86_64)
 
 LOCAL_SRC_FILES += \
