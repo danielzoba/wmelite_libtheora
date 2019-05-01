@@ -47,10 +47,10 @@ ifeq ($(TARGET_ARCH_ABI),armeabi-v7a)
 LOCAL_SRC_FILES += \
         $(LOCAL_PATH)/lib/arm_android_studio/armcpu.c \
         $(LOCAL_PATH)/lib/arm_android_studio/armstate.c \
-        $(LOCAL_PATH)/lib/arm_android_studio/armbits.asm \
-        $(LOCAL_PATH)/lib/arm_android_studio/armfrag.asm \
-        $(LOCAL_PATH)/lib/arm_android_studio/armidct.asm \
-        $(LOCAL_PATH)/lib/arm_android_studio/armloop.asm
+        $(LOCAL_PATH)/lib/arm_android_studio/armbits.s \
+        $(LOCAL_PATH)/lib/arm_android_studio/armfrag.s \
+        $(LOCAL_PATH)/lib/arm_android_studio/armidct.s \
+        $(LOCAL_PATH)/lib/arm_android_studio/armloop.s
 
 LOCAL_CFLAGS += -D_ARM -DOC_ARM_ASM -DOC_ARM_ASM_EDSP=1 -DOC_ARM_ASM_MEDIA=1 -DOC_ARM_ASM_NEON=1 -DOC_ARM_CAN_UNALIGN=1 -DOC_ARM_CAN_UNALIGN_LDRD=0 -mfpu=neon    
         
